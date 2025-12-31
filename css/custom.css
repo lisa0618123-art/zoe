@@ -1,0 +1,11 @@
+/* p {coior: #ea7673;} */
+
+/* .textFormat {font-size: 32px;color: #dd9933;*/
+
+:root,
+[data-bs-theme=light] {
+--bs-dark-rgb: 194,143,227;
+}
+
+
+
